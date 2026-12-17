@@ -1,1 +1,1 @@
-# -renci-ba-ar-s-
+# Ogrenci-basarisi
